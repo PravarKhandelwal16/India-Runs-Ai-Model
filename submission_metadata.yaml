@@ -1,0 +1,5 @@
+team_name: "Antigravity AI"
+submission_date: "2026-06-17"
+description: "High-performance CPU-based candidate ranking system with advanced honeypot detection."
+entry_point: "run_ranker.py"
+language: "Python 3.10+"

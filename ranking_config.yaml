@@ -1,0 +1,7 @@
+weights:
+  skill:      0.35
+  experience: 0.20
+  career:     0.15
+  signal:     0.15
+  activity:   0.10
+  risk:       0.20

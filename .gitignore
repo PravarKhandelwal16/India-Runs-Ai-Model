@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+node_modules/
+outputs/*
+!outputs/sample_submission.csv
+*.log
